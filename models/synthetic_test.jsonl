@@ -1,0 +1,138 @@
+{"text": "ngilama maize okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "how do I use this", "intent": "help", "tags": ["O", "O", "O", "O", "O"]}
+{"text": "where can I get chickens near Mutare", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "fetereza in Bulawayo costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "when is my order coming", "intent": "track", "tags": ["O", "O", "O", "O", "O"]}
+{"text": "please cancel order", "intent": "cancel", "tags": ["O", "O", "O"]}
+{"text": "zimalini chibage", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "who won the match", "intent": "unknown", "tags": ["O", "O", "O", "O"]}
+{"text": "ndirikutsvaga status ye order", "intent": "track", "tags": ["O", "O", "O", "O"]}
+{"text": "who wants to buy my irayisi in Harare", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "I no longer want this order", "intent": "cancel", "tags": ["O", "O", "O", "O", "O", "O"]}
+{"text": "who wants to buy my mupunga in Gokwe", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "need assistance", "intent": "help", "tags": ["O", "O"]}
+{"text": "ndoda kutengesa umanyolo mu Chinhoyi", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "has my order arrived", "intent": "track", "tags": ["O", "O", "O", "O"]}
+{"text": "ushukela in Chinhoyi costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "handichadi kutenga", "intent": "cancel", "tags": ["O", "O"]}
+{"text": "solve my homework", "intent": "unknown", "tags": ["O", "O", "O"]}
+{"text": "ndibatsirei", "intent": "help", "tags": ["O"]}
+{"text": "can I buy 2 bags sugar under $60", "intent": "buy", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "who wants to buy my irayisi in Mutare", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ummbila in Masvingo costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "who wants to buy my solar panels in Gokwe", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "ndoda kutengesa shuga mu Bulawayo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "tell me a story", "intent": "unknown", "tags": ["O", "O", "O", "O"]}
+{"text": "can I buy 2 chibage under $8", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "ndirikuda 2 bags maize pedyo ne Marondera", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "can I buy 2 bags amafutha under $25", "intent": "buy", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "ngidinga maize meal e Chinhoyi", "intent": "buy", "tags": ["O", "B-product", "I-product", "O", "B-location"]}
+{"text": "ngidinga sugar e Masvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "where can I get amafutha near Chinhoyi", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "zimalini inkukhu", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "ngidinga chickens e Masvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ndirikuda 10kg mafuta pedyo ne Chinhoyi", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "who wants to buy my mealie meal in Harare", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "who wants to buy my mafuta in Gokwe", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ndirikuda 5 cooking oil pedyo ne Harare", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "B-location"]}
+{"text": "which shop has cheaper cooking oil", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product", "I-product"]}
+{"text": "where can I get mealie meal near Chinhoyi", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "ndoda kutengesa upfu mu Bulawayo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "rice in Gokwe costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "which shop has cheaper maize", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "ndirikuda 2kg cooking oil pedyo ne Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "B-location"]}
+{"text": "can I buy 5 simende under $60", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "ndirikuda 1 umanyolo pedyo ne Masvingo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "can I buy 5 usimende under $5", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "can I buy 10kg impuphu under $8", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "ndoda kutengesa irayisi mu Mutare", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "which shop has cheaper insipho", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "zimalini insipho", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "zimalini cement", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "shuga in Mutare costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ngilama amafutha okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "ndoda kutengesa solar panels mu Masvingo", "intent": "sell", "tags": ["O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "zimalini maize", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "ndirikuda 20 amaphaneli pedyo ne Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "zimalini fertilizer", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "ndoda kutengesa upfu mu Masvingo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "which shop has cheaper solar panel", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product", "I-product"]}
+{"text": "ngidinga mafuta e Marondera", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "where can I get impuphu near Chinhoyi", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "umanyolo in Harare costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ndoda kutengesa ummbila mu Marondera", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "cooking oil in Bindura costs how much", "intent": "compare", "tags": ["B-product", "I-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ndoda kutengesa cement mu Bulawayo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ndirikuda 2kg impuphu pedyo ne Gokwe", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "which shop has cheaper sugar", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "ndoda kutengesa cement mu Marondera", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "where can I get sipo near Marondera", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa sipo mu Gokwe", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ngilama sugar okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "ndirikuda 10 shuga pedyo ne Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "ngilama ushukela okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "which shop has cheaper mupunga", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "which shop has cheaper chibage", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "zimalini usimende", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "can I buy 20 inkukhu under $60", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "which shop has cheaper upfu", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "who wants to buy my ushukela in Bulawayo", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa cement mu Masvingo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa maize meal mu Harare", "intent": "sell", "tags": ["O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "can I buy 5 fertilizer under $15", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "who wants to buy my maize in Chinhoyi", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "which shop has cheaper rice", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "simende in Marondera costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ndirikuda 10 insipho pedyo ne Masvingo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "can I buy 1 chibage under $15", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "sugar in Gokwe costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "which shop has cheaper ummbila", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "ndirikuda 2 rice pedyo ne Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "soap in Gokwe costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "zimalini masolar", "intent": "compare", "tags": ["O", "B-product"]}
+{"text": "can I buy 10 huku under $8", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "who wants to buy my solar panel in Bindura", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "ndirikuda 1 impuphu pedyo ne Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "ndoda kutengesa mupunga mu Mutare", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "who wants to buy my umanyolo in Marondera", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "solar panels in Harare costs how much", "intent": "compare", "tags": ["B-product", "I-product", "O", "B-location", "O", "O", "O"]}
+{"text": "can I buy 2 bags sugar under $8", "intent": "buy", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "O", "O"]}
+{"text": "which shop has cheaper inkukhu", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "who wants to buy my solar panel in Marondera", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "ndoda kutengesa ummbila mu Gokwe", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "who wants to buy my irayisi in Marondera", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "who wants to buy my upfu in Marondera", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa chickens mu Masvingo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ngidinga irayisi e Mutare", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ngilama rice okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "ngidinga fertiliser e Harare", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ngidinga upfu e Bulawayo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "where can I get cement near Mutare", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ngidinga mafuta e Masvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ndirikuda 1 soap pedyo ne Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "B-location"]}
+{"text": "ndoda kutengesa maize meal mu Bulawayo", "intent": "sell", "tags": ["O", "O", "B-product", "I-product", "O", "B-location"]}
+{"text": "chickens in Harare costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "can I buy 20 mealie meal under $5", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "I-product", "O", "O", "O"]}
+{"text": "who wants to buy my soap in Bindura", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa simende mu Bulawayo", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ngidinga ummbila e Harare", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "which shop has cheaper ushukela", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "ngidinga mafuta e Bulawayo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa ummbila mu Chinhoyi", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ngidinga upfu e Masvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "which shop has cheaper fertilizer", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"]}
+{"text": "ngilama simende okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "ngidinga insipho e Marondera", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ngilama solar panels okuthengisa", "intent": "sell", "tags": ["O", "B-product", "I-product", "O"]}
+{"text": "maize meal in Chinhoyi costs how much", "intent": "compare", "tags": ["B-product", "I-product", "O", "B-location", "O", "O", "O"]}
+{"text": "mafuta in Masvingo costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ngilama impuphu okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "ngilama inkukhu okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "ndoda kutengesa chickens mu Mutare", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "fertiliser in Gokwe costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ngilama mafuta okuthengisa", "intent": "sell", "tags": ["O", "B-product", "O"]}
+{"text": "mupunga in Harare costs how much", "intent": "compare", "tags": ["B-product", "O", "B-location", "O", "O", "O"]}
+{"text": "ngidinga ushukela e Masvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "ndoda kutengesa chibage mu Mutare", "intent": "sell", "tags": ["O", "O", "B-product", "O", "B-location"]}
+{"text": "ngidinga rice e Harare", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"]}
+{"text": "can I buy 5 ummbila under $15", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "O", "O", "O"]}

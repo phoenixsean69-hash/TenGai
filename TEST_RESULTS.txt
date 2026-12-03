@@ -1,0 +1,13 @@
+test_01_model (test_system.System.test_01_model) ... ok
+test_02_purchase (test_system.System.test_02_purchase) ... ok
+test_03_budget_and_isolation (test_system.System.test_03_budget_and_isolation) ... ok
+test_04_context (test_system.System.test_04_context) ... ok
+test_05_sell_stop (test_system.System.test_05_sell_stop) ... ok
+test_06_webhook (test_system.System.test_06_webhook) ... ok
+test_07_caimex_mock (test_system.System.test_07_caimex_mock) ... ok
+test_08_ui (test_system.System.test_08_ui) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.143s
+
+OK

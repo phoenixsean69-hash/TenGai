@@ -1,0 +1,103 @@
+{
+  "model": "TENGAI-Neni V1",
+  "dataset": "Synthetic, template-disjoint split; no human validation",
+  "training_device": "cpu",
+  "train_examples": 527,
+  "test_examples": 138,
+  "parameters": 168052,
+  "weights_bytes": 676977,
+  "intent_accuracy": 0.5217,
+  "intent_macro_f1": 0.4568,
+  "entity_token_macro_f1": 0.7152,
+  "cpu_p95_ms": 0.68,
+  "loss": [
+    2.6802,
+    1.7369,
+    1.1922,
+    0.7286,
+    0.4394,
+    0.2806,
+    0.1913,
+    0.141,
+    0.1083,
+    0.0858,
+    0.0667,
+    0.0533,
+    0.0431,
+    0.0345
+  ],
+  "labels": [
+    "buy",
+    "sell",
+    "compare",
+    "track",
+    "help",
+    "cancel",
+    "unknown"
+  ],
+  "confusion_matrix": [
+    [
+      25,
+      14,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      29,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      28,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ]
+}
