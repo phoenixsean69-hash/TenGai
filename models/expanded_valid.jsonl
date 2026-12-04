@@ -1,0 +1,213 @@
+{"text": "ngicela intengo yegrain", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "ngifuna abathengi becement", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "what is the population of Gokwe", "intent": "unknown", "tags": ["O", "O", "O", "O", "O", "B-location"], "family": "what is the population of {l}"}
+{"text": "what is the population of Marondera", "intent": "unknown", "tags": ["O", "O", "O", "O", "O", "B-location"], "family": "what is the population of {l}"}
+{"text": "ngicela ukungitholela sugar eGokwe", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "what are merchants asking for impuphu", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ngifuna abathengi beumanyolo", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "please source solar panel for me at Masvingo", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "what is the population of Masvingo", "intent": "unknown", "tags": ["O", "O", "O", "O", "O", "B-location"], "family": "what is the population of {l}"}
+{"text": "whats the going price of fetereza", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "please source groceries for me at Masvingo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "i oda yami ikuphi manje", "intent": "track", "tags": ["O", "O", "O", "O", "O"], "family": "i oda yami ikuphi manje"}
+{"text": "need a store with shuga", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "I am a vendor with masolar", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "ngifuna abathengi beummbila", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "ndirikutevera order yangu", "intent": "track", "tags": ["O", "O", "O"], "family": "ndirikutevera order yangu"}
+{"text": "what are merchants asking for simende", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ndingawana ushukela kupi muBindura", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "I wish to offer cooking oil to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "I-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ngicela intengo yesugar", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "what is the population of Chinhoyi", "intent": "unknown", "tags": ["O", "O", "O", "O", "O", "B-location"], "family": "what is the population of {l}"}
+{"text": "ndirikuda vatengi veinkukhu", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "what are merchants asking for fetereza", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "need a store with cement", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "need a store with cooking oil", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product", "I-product"], "family": "need a store with {p}"}
+{"text": "ndirikuda vatengi vesipo", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "what are merchants asking for cleaning supplies", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "what are merchants asking for {p}"}
+{"text": "ndingawana shuga kupi muGokwe", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ndoda kudzidza geography", "intent": "unknown", "tags": ["O", "O", "O"], "family": "ndoda kudzidza geography"}
+{"text": "help me find people to buy my soap", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "ngifuna abathengi besoap", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "ngicela intengo yechibage", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "show affordable prices for chickens", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "ngicela ukungitholela farm inputs eBulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "ndoda kuziva mutengo wegrain", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "can I purchase insipho today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "ndingawana simende kupi muGokwe", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ngicela ukungitholela umanyolo eHarare", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "whats the going price of solar panels", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "whats the going price of {p}"}
+{"text": "show affordable prices for insipho", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "can I purchase food today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "ngicela ukungitholela mafuta eMutare", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "whats the going price of mealie meal", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "whats the going price of {p}"}
+{"text": "ngicela intengo yeummbila", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "ndingawana chickens kupi muMasvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ndoda kuziva mutengo weumanyolo", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "ngifuna abathengi befertiliser", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "ndoda kuziva mutengo wechibage", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "I wish to offer usimende to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ngicela intengo yechickens", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "I want the purchase stopped", "intent": "cancel", "tags": ["O", "O", "O", "O", "O"], "family": "I want the purchase stopped"}
+{"text": "ngifuna abathengi bemaize meal", "intent": "sell", "tags": ["O", "O", "B-product", "I-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "ngifuna abathengi beimpuphu", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "ngifuna abathengi bechibage", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "I wish to offer fertilizer to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "what are merchants asking for soap", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "show affordable prices for ushukela", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "show affordable prices for mupunga", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "show affordable prices for irayisi", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "need a store with insipho", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "what are merchants asking for umanyolo", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ndoda kuziva mutengo wemasolar", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "explain how to begin", "intent": "help", "tags": ["O", "O", "O", "O"], "family": "explain how to begin"}
+{"text": "I wish to offer rice to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "need a store with mupunga", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "whats the going price of fertiliser", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "whats the going price of rice", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "can I purchase inkukhu today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "please source mafuta for me at Mutare", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "ngicela intengo yesimende", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "can I purchase sweetener today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "help me find people to buy my ushukela", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "ndingawana amaphaneli kupi muMasvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "need a store with irayisi", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "ngifuna abathengi besimende", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "whats the going price of maize meal", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "whats the going price of {p}"}
+{"text": "ndirikuda vatengi vemealie meal", "intent": "sell", "tags": ["O", "O", "B-product", "I-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "whats the going price of sweetener", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "ngicela ukungitholela inkukhu eChinhoyi", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "I would like to cancel the transaction", "intent": "cancel", "tags": ["O", "O", "O", "O", "O", "O", "O"], "family": "I would like to cancel the transaction"}
+{"text": "please source solar panels for me at Mutare", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "need a store with simende", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "I wish to offer impuphu to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ndoda kuziva mutengo wechickens", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "ngicela ukungitholela ushukela eGokwe", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "ndirikuda vatengi vechickens", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "tell me a historical fact", "intent": "unknown", "tags": ["O", "O", "O", "O", "O"], "family": "tell me a historical fact"}
+{"text": "ndoda kuziva mutengo weshuga", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "show me the available commands", "intent": "help", "tags": ["O", "O", "O", "O", "O"], "family": "show me the available commands"}
+{"text": "ndirikuda vatengi vehuku", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "ndirikuda vatengi vechibage", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "please source chickens for me at Chinhoyi", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "show affordable prices for maize", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "ndingawana soap kupi muMasvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ndoda kuti order yangu imire", "intent": "cancel", "tags": ["O", "O", "O", "O", "O"], "family": "ndoda kuti order yangu imire"}
+{"text": "ngicela intengo yerice", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "ngicela intengo yemaize meal", "intent": "compare", "tags": ["O", "O", "B-product", "I-product"], "family": "ngicela intengo ye{p}"}
+{"text": "ngifuna abathengi beupfu", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "ndingawana fertiliser kupi muBindura", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ndoda kuziva mutengo wemafuta", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "can I purchase soap today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "what is the population of Bulawayo", "intent": "unknown", "tags": ["O", "O", "O", "O", "O", "B-location"], "family": "what is the population of {l}"}
+{"text": "ndingawana inkukhu kupi muBulawayo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "please source ummbila for me at Mutare", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "can I purchase fertilizer today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "ngicela ukungitholela sipo eMutare", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "what are merchants asking for solar panel", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "what are merchants asking for {p}"}
+{"text": "ngicela ukungitholela mupunga eMarondera", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "can I purchase umanyolo today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "help me find people to buy my cooking oil", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product", "I-product"], "family": "help me find people to buy my {p}"}
+{"text": "ngicela intengo yemaize", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "ndingawana usimende kupi muMasvingo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "show affordable prices for ummbila", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "I wish to offer ummbila to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "I am a vendor with ushukela", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "I am a vendor with maize", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "ngifuna ukwazi ngekhompyutha", "intent": "unknown", "tags": ["O", "O", "O"], "family": "ngifuna ukwazi ngekhompyutha"}
+{"text": "please source simende for me at Bindura", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "what are merchants asking for solar panels", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "what are merchants asking for {p}"}
+{"text": "I am a vendor with simende", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "I am new to this service", "intent": "help", "tags": ["O", "O", "O", "O", "O", "O"], "family": "I am new to this service"}
+{"text": "help me find people to buy my solar panels", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product", "I-product"], "family": "help me find people to buy my {p}"}
+{"text": "help me find people to buy my umanyolo", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "ngicela intengo yesipo", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "please source amaphaneli for me at Bindura", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "ndirikuda vatengi veirayisi", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "ngicela ukwazi ukuthi isebenza njani", "intent": "help", "tags": ["O", "O", "O", "O", "O"], "family": "ngicela ukwazi ukuthi isebenza njani"}
+{"text": "ndoda kuziva mutengo wesoap", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "I wish to offer shuga to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ndoda kuziva mutengo weupfu", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "ndoda kuziva mutengo weirayisi", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "whats the going price of umanyolo", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "ndingawana inkukhu kupi muMarondera", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ndingatanga sei", "intent": "help", "tags": ["O", "O"], "family": "ndingatanga sei"}
+{"text": "please source chickens for me at Masvingo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "I am a vendor with chibage", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "ngicela ukungitholela mupunga eBulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "please source cleaning supplies for me at Gokwe", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "ndoda kuziva mutengo wesipo", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "ngicela ukungitholela grain eChinhoyi", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "please source solar panel for me at Harare", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "can I purchase shuga today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "what are merchants asking for amafutha", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "check if my goods are ready", "intent": "track", "tags": ["O", "O", "O", "O", "O", "O"], "family": "check if my goods are ready"}
+{"text": "ngicela ukungitholela huku eGokwe", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "what are merchants asking for sugar", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ndirikuda vatengi veumanyolo", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "I wish to offer amafutha to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ngicela ukungitholela food eBindura", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "show affordable prices for inkukhu", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "ngicela ukungitholela sugar eBulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "need a store with grain", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "can I purchase upfu today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "I am a vendor with chickens", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "can I purchase usimende today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "whats the going price of amafutha", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "help me find people to buy my sipo", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "is the delivery on its way", "intent": "track", "tags": ["O", "O", "O", "O", "O", "O"], "family": "is the delivery on its way"}
+{"text": "ngicela intengo yefetereza", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "write a birthday message", "intent": "unknown", "tags": ["O", "O", "O", "O"], "family": "write a birthday message"}
+{"text": "ndoda kuziva mutengo wemupunga", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "help me find people to buy my inkukhu", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "ngifuna abathengi beinsipho", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "show affordable prices for fetereza", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "what are merchants asking for fertiliser", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ngicela ukungitholela insipho eGokwe", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "ndirikuda vatengi vemaize", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "need a store with upfu", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "what are merchants asking for food", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ngicela intengo yemafuta", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "what is the population of Mutare", "intent": "unknown", "tags": ["O", "O", "O", "O", "O", "B-location"], "family": "what is the population of {l}"}
+{"text": "I wish to offer fertiliser to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ndingawana food kupi muGokwe", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ngifuna abathengi befertilizer", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "can I purchase groceries today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}
+{"text": "whats the going price of amaphaneli", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "whats the going price of {p}"}
+{"text": "ndirikuda vatengi veupfu", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "please source huku for me at Harare", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "help me find people to buy my insipho", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "need a store with rice", "intent": "buy", "tags": ["O", "O", "O", "O", "B-product"], "family": "need a store with {p}"}
+{"text": "angisathandi ukuqhubeka le oda", "intent": "cancel", "tags": ["O", "O", "O", "O"], "family": "angisathandi ukuqhubeka le oda"}
+{"text": "I am a vendor with impuphu", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "ndirikuda vatengi veinsipho", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "help me find people to buy my rice", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "show affordable prices for huku", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "help me find people to buy my ummbila", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "I am a vendor with solar panels", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product", "I-product"], "family": "I am a vendor with {p}"}
+{"text": "I am a vendor with sipo", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "help me find people to buy my chibage", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "ndoda kuziva mutengo wemaize meal", "intent": "compare", "tags": ["O", "O", "O", "B-product", "I-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "can you locate my previous order", "intent": "track", "tags": ["O", "O", "O", "O", "O", "O"], "family": "can you locate my previous order"}
+{"text": "ndingawana building materials kupi muGokwe", "intent": "buy", "tags": ["O", "B-product", "I-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "please undo the pending order", "intent": "cancel", "tags": ["O", "O", "O", "O", "O"], "family": "please undo the pending order"}
+{"text": "please source solar panel for me at Gokwe", "intent": "buy", "tags": ["O", "O", "B-product", "I-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "show affordable prices for grain", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product"], "family": "show affordable prices for {p}"}
+{"text": "I wish to offer simende to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "help me find people to buy my usimende", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "O", "O", "B-product"], "family": "help me find people to buy my {p}"}
+{"text": "I am a vendor with shuga", "intent": "sell", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "I am a vendor with {p}"}
+{"text": "can I purchase mealie meal today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "I-product", "O"], "family": "can I purchase {p} today"}
+{"text": "ndingawana mafuta kupi muBulawayo", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "what are merchants asking for ushukela", "intent": "compare", "tags": ["O", "O", "O", "O", "O", "B-product"], "family": "what are merchants asking for {p}"}
+{"text": "ndirikuda vatengi vesugar", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "ndingawana rice kupi muHarare", "intent": "buy", "tags": ["O", "B-product", "O", "B-location"], "family": "ndingawana {p} kupi mu{l}"}
+{"text": "ngicela ukungitholela chibage eHarare", "intent": "buy", "tags": ["O", "O", "B-product", "B-location"], "family": "ngicela ukungitholela {p} e{l}"}
+{"text": "I wish to offer huku to customers", "intent": "sell", "tags": ["O", "O", "O", "O", "B-product", "O", "O"], "family": "I wish to offer {p} to customers"}
+{"text": "ndirikuda vatengi vefertiliser", "intent": "sell", "tags": ["O", "O", "B-product"], "family": "ndirikuda vatengi ve{p}"}
+{"text": "ndoda kuziva mutengo weusimende", "intent": "compare", "tags": ["O", "O", "O", "B-product"], "family": "ndoda kuziva mutengo we{p}"}
+{"text": "ngifuna abathengi becooking oil", "intent": "sell", "tags": ["O", "O", "B-product", "I-product"], "family": "ngifuna abathengi be{p}"}
+{"text": "please source huku for me at Bulawayo", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "ngicela intengo yemupunga", "intent": "compare", "tags": ["O", "O", "B-product"], "family": "ngicela intengo ye{p}"}
+{"text": "please source ushukela for me at Harare", "intent": "buy", "tags": ["O", "O", "B-product", "O", "O", "O", "B-location"], "family": "please source {p} for me at {l}"}
+{"text": "show affordable prices for mealie meal", "intent": "compare", "tags": ["O", "O", "O", "O", "B-product", "I-product"], "family": "show affordable prices for {p}"}
+{"text": "can I purchase rice today", "intent": "buy", "tags": ["O", "O", "O", "B-product", "O"], "family": "can I purchase {p} today"}

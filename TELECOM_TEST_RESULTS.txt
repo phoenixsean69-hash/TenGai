@@ -1,0 +1,52 @@
+test_01_model (test_system.System.test_01_model) ... ok
+test_02_purchase (test_system.System.test_02_purchase) ... ok
+test_03_budget_and_isolation (test_system.System.test_03_budget_and_isolation) ... ok
+test_04_context (test_system.System.test_04_context) ... ok
+test_05_sell_stop (test_system.System.test_05_sell_stop) ... ok
+test_06_webhook (test_system.System.test_06_webhook) ... ok
+test_07_caimex_mock (test_system.System.test_07_caimex_mock) ... ok
+test_08_ui (test_system.System.test_08_ui) ... ok
+test_dismiss (test_z_recommendations.RecommendationTests.test_dismiss) ... ok
+test_no_affordable_alternative (test_z_recommendations.RecommendationTests.test_no_affordable_alternative) ... ok
+test_optout_persistent_and_isolated (test_z_recommendations.RecommendationTests.test_optout_persistent_and_isolated) ... ok
+test_other_town (test_z_recommendations.RecommendationTests.test_other_town) ... ok
+test_smaller_and_explicit_confirmation (test_z_recommendations.RecommendationTests.test_smaller_and_explicit_confirmation) ... ok
+test_stale_offer (test_z_recommendations.RecommendationTests.test_stale_offer) ... ok
+test_budget_stock_and_town (test_zz_semantic.SemanticTests.test_budget_stock_and_town) ... ok
+test_caimex_corrects_and_suggests (test_zz_semantic.SemanticTests.test_caimex_corrects_and_suggests) ... ok
+test_invalid_and_exclusion (test_zz_semantic.SemanticTests.test_invalid_and_exclusion) ... ok
+test_null_response_fallback (test_zz_semantic.SemanticTests.test_null_response_fallback) ... ok
+test_opt_out_and_dismiss (test_zz_semantic.SemanticTests.test_opt_out_and_dismiss) ... ok
+test_real_sms_no_external (test_zz_semantic.SemanticTests.test_real_sms_no_external) ... ok
+test_ambiguous_request_no_seller (test_zzz_caimex_recovery.CaimexRecoveryTests.test_ambiguous_request_no_seller) ... ok
+test_explicit_buy_known_product (test_zzz_caimex_recovery.CaimexRecoveryTests.test_explicit_buy_known_product) ... ok
+test_fenced_json (test_zzz_caimex_recovery.CaimexRecoveryTests.test_fenced_json) ... ok
+test_http_failure (test_zzz_caimex_recovery.CaimexRecoveryTests.test_http_failure) ... ok
+test_timeout (test_zzz_caimex_recovery.CaimexRecoveryTests.test_timeout) ... ok
+test_truncated_output (test_zzz_caimex_recovery.CaimexRecoveryTests.test_truncated_output) ... ok
+test_active_unchanged (test_zzzz_model_lab.ModelLabTests.test_active_unchanged) ... ok
+test_common_benchmark (test_zzzz_model_lab.ModelLabTests.test_common_benchmark) ... ok
+test_raw_comparison_no_external_calls (test_zzzz_model_lab.ModelLabTests.test_raw_comparison_no_external_calls) ... ok
+test_ask_clears_checkout_and_no_payment (test_zzzzz_assistant.AssistantTests.test_ask_clears_checkout_and_no_payment) ... ok
+test_education (test_zzzzz_assistant.AssistantTests.test_education) ... ok
+test_invalid_router (test_zzzzz_assistant.AssistantTests.test_invalid_router) ... ok
+test_language_followup_and_isolation (test_zzzzz_assistant.AssistantTests.test_language_followup_and_isolation) ... ok
+test_long_output (test_zzzzz_assistant.AssistantTests.test_long_output) ... ok
+test_privacy_and_stop (test_zzzzz_assistant.AssistantTests.test_privacy_and_stop) ... ok
+test_prompt_lab (test_zzzzz_assistant.AssistantTests.test_prompt_lab) ... ok
+test_shop_and_no_external_for_routine (test_zzzzz_assistant.AssistantTests.test_shop_and_no_external_for_routine) ... ok
+test_bad_destination_and_segments (test_zzzzzz_network.VirtualNetworkTests.test_bad_destination_and_segments) ... ok
+test_duplicate_envelope (test_zzzzzz_network.VirtualNetworkTests.test_duplicate_envelope) ... ok
+test_gateway_failure_and_restore (test_zzzzzz_network.VirtualNetworkTests.test_gateway_failure_and_restore) ... ok
+test_handset_failure_does_not_repeat_order (test_zzzzzz_network.VirtualNetworkTests.test_handset_failure_does_not_repeat_order) ... ok
+test_lifecycle_and_real_commerce (test_zzzzzz_network.VirtualNetworkTests.test_lifecycle_and_real_commerce) ... ok
+test_operator_auth (test_zzzzzz_network.VirtualNetworkTests.test_operator_auth) ... ok
+test_retailer_order_feed (test_zzzzzz_network.VirtualNetworkTests.test_retailer_order_feed) ... ok
+test_stop_suppresses_reply (test_zzzzzz_network.VirtualNetworkTests.test_stop_suppresses_reply) ... ok
+test_subscriber_isolation (test_zzzzzz_network.VirtualNetworkTests.test_subscriber_isolation) ... ok
+test_virtual_knowledge (test_zzzzzz_network.VirtualNetworkTests.test_virtual_knowledge) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 1.082s
+
+OK
